@@ -22,6 +22,8 @@ This code is based on [Microsoft.AspNetCore.Authentication.JwtBearer](https://gi
 
  > If you need it for ASP.NET Core 9.0, check [Tag 9.0.0](https://github.com/DOMZE/fake-authentication-jwtbearer/tree/9.0.0)
 
+ > If you need it for ASP.NET Core 10.0, check [Tag 10.0.1](https://github.com/DOMZE/fake-authentication-jwtbearer/tree/10.0.1)
+
 **NOTE**: Version 4.0 was skipped to follow Microsoft versioning pattern for .NET
 
 ## How to install it?
